@@ -3,6 +3,8 @@
 Deterministic single line: no randomness, clock, network, or input.
 Evolution of v1: same two bags and clocks, concrete visual ending.
 106 bytes, inside the 1-200 character gate.
+Packaging revision: output proof re-verified in empty directories,
+entry text unchanged byte for byte.
 """
 
 import os
